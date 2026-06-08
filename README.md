@@ -1,5 +1,5 @@
 
-# Stock Manager
+# Inventory Management
 
 Backend inventory management system developed in Java.
 
